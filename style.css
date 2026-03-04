@@ -1,0 +1,189 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html, body{
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    font-family: Arial, sans-serif;
+}
+
+.tela{
+    width:100%;
+    height:100%;
+    position:relative;
+}
+
+/* FUNDO */
+
+.fundo{
+    width:100%;
+    height:100%;
+    position:relative;
+    overflow:hidden;
+}
+
+.bg{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.fundo.ofuscado{
+    filter: blur(6px) brightness(0.85);
+}
+
+/* CENÁRIO */
+
+.arvore{
+    position:absolute;
+    bottom:0;
+    z-index:3;
+}
+
+.arvore.direita{
+    right:0;
+    height:65%;
+}
+
+.arvore.esquerda{
+    left:0;
+    height:65%;
+}
+
+.sol{
+    position:absolute;
+    top:10px;
+    left:50%;
+    transform:translateX(-50%);
+    width:200px;
+    z-index:2;
+}
+
+.nuvem{
+    position:absolute;
+    top:0;
+    z-index:2;
+    width:260px;
+}
+
+.n1{ left:10px; }
+.n2{ right:10px; transform:scaleX(-1); width:300px; }
+.n3{ left:25%; transform:scaleX(-1); width:240px; }
+.n4{ right:25%; width:280px; }
+
+/* REVELAÇÃO */
+
+.revelacao{
+    position:absolute;
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%);
+    z-index:5;
+    display:none;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+/* TEXTO */
+
+#textoBox{
+    display:inline-block;
+    white-space:nowrap;
+    font-size:48px;
+    font-weight:bold;
+    color:#ffffff;
+    text-shadow:2px 2px 4px rgba(0,0,0,0.4);
+    line-height:60px;
+    position:relative;
+    z-index:3;
+}
+
+#textoMask{
+    position:absolute;
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%);
+    overflow:hidden;
+    white-space:nowrap;
+    z-index:3;
+}
+
+/* BLUSH */
+
+.blush-box{
+    position:absolute;
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%);
+    overflow:hidden;
+    z-index:2;
+}
+
+#blushImg{
+    position:absolute;
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%);
+    display:block;
+    pointer-events:none;
+}
+
+/* PINCEL */
+
+#pincel{
+    position:absolute;
+    left:0;
+    top:0; /* não controla mais pelo CSS */
+    height:55px;
+    z-index:4;
+    opacity:0;
+    pointer-events:none;
+}
+
+/* TELA FECHADA */
+
+.overlay{
+    position:absolute;
+    inset:0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    z-index:10;
+}
+
+.convite-area{
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.convite-fechado{
+    width:300px;
+}
+
+.titulo-convite{
+    position:absolute;
+    top:30%;
+    transform:translateY(-50%);
+    font-size:26px;
+    font-weight:bold;
+    color:#8b3d6e;
+}
+
+#btnAbrir{
+    position:absolute;
+    bottom:120px;
+    padding:10px 28px;
+    border:none;
+    border-radius:20px;
+    background:#ff7bbf;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
